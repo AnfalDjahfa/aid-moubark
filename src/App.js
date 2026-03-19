@@ -8,10 +8,7 @@ import confetti from "canvas-confetti";
 function App() {
   const [showPopup, setShowPopup] = useState(false);
 
-   const playSound = () => {
-    const audio = new Audio("aid.mp3");
-    audio.play();
-  };
+  
 
 
   const handleConfetti = () => {
@@ -29,7 +26,7 @@ function App() {
       });
     }, 300);
 
-    playSound();
+   
     setShowPopup(true); // 💬 popup
   };
 
