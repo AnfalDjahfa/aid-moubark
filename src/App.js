@@ -8,7 +8,11 @@ import confetti from "canvas-confetti";
 function App() {
   const [showPopup, setShowPopup] = useState(false);
 
-  
+   const playSound = () => {
+    const audio = new Audio("aid.mp3");
+    audio.play();
+  };
+
 
   const handleConfetti = () => {
     confetti({
@@ -25,7 +29,7 @@ function App() {
       });
     }, 300);
 
-   
+    playSound();
     setShowPopup(true); // 💬 popup
   };
 
@@ -51,7 +55,7 @@ function App() {
         transition={{ delay: 1 }}
       >
        
-        أهنتكم بعيد الفطر السعيد
+        أهنئكم بمناسبة عيد الفطر السعيد
         
          أعاده الله علينا وعليكم بالخير  
         أدام الله أعيادكم بقرب من تحبون  
