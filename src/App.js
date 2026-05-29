@@ -4,6 +4,7 @@ import "aos/dist/aos.css";
 import { useEffect, useState } from "react";
 import "./style.css";
 import confetti from "canvas-confetti";
+import aidImg from './assets/aid.png'; 
 
 function App() {
   const [showPopup, setShowPopup] = useState(false);
@@ -61,7 +62,7 @@ function App() {
 
       {/* صورة */}
       <div data-aos="fade-up">
-        <img src="/aid.png" alt="aid" className="image" />
+       <img src={aidImg} alt="aid" className="image" />
       </div>
 
       {/* زر */}
