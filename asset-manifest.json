@@ -1,13 +1,14 @@
 {
   "files": {
     "main.css": "/aid-moubark/static/css/main.10dd36f8.css",
-    "main.js": "/aid-moubark/static/js/main.0a78a956.js",
+    "main.js": "/aid-moubark/static/js/main.ec408026.js",
+    "static/media/aid.png": "/aid-moubark/static/media/aid.ef16c050db02fa378ad7.png",
     "index.html": "/aid-moubark/index.html",
     "main.10dd36f8.css.map": "/aid-moubark/static/css/main.10dd36f8.css.map",
-    "main.0a78a956.js.map": "/aid-moubark/static/js/main.0a78a956.js.map"
+    "main.ec408026.js.map": "/aid-moubark/static/js/main.ec408026.js.map"
   },
   "entrypoints": [
     "static/css/main.10dd36f8.css",
-    "static/js/main.0a78a956.js"
+    "static/js/main.ec408026.js"
   ]
 }
